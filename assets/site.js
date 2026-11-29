@@ -1,0 +1,16 @@
+document.querySelectorAll('.player button').forEach(function(b){b.addEventListener('click',function(){
+var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+b.dataset.v+'?autoplay=1&rel=0';
+f.title=b.getAttribute('aria-label');f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;
+b.parentNode.replaceChild(f,b);});});
+(function(){function get(k){try{return JSON.parse(localStorage.getItem(k)||'null')}catch(e){return null}}
+function put(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+var me=document.body.dataset.story,favs=get('djt_favs')||{};
+if(me){put('djt_last',{slug:me,title:document.body.dataset.title});
+var fb=document.getElementById('fav');if(fb){var sync=function(){var on=!!favs[me];fb.textContent=on?'♥ Saved':'♡ Save';fb.setAttribute('aria-pressed',on)};
+sync();fb.hidden=false;fb.addEventListener('click',function(){if(favs[me])delete favs[me];else favs[me]=document.body.dataset.title;put('djt_favs',favs);sync()});}}
+var cont=document.getElementById('continue'),last=get('djt_last');
+if(cont&&last&&last.slug){var a=document.createElement('a');a.className='btn ghost';a.href='stories/'+encodeURIComponent(last.slug)+'/';
+a.textContent='Continue: '+last.title;cont.appendChild(a)}
+var sv=document.getElementById('saved'),keys=Object.keys(favs);
+if(sv&&keys.length){var ul=sv.querySelector('ul');keys.forEach(function(k){var li=document.createElement('li'),a=document.createElement('a');
+a.href='stories/'+encodeURIComponent(k)+'/';a.textContent=favs[k];li.appendChild(a);ul.appendChild(li)});sv.hidden=false}})();
