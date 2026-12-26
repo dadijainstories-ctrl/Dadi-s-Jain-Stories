@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="hi"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; style-src-attr 'unsafe-inline'; img-src 'self'; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>ज्ञान चौपड़ · दादी की जैन कहानियाँ</title>
+<meta name="description" content="ज्ञान की पुरानी जैन चौपड़। गुणों की सीढ़ी चढ़ें, सही जवाब देकर क्रोध, मान, माया और लोभ के साँपों से बचें, और सिद्धशिला तक पहुँचें। 1 से 4 खिलाड़ी, नन्हे बच्चों से बड़ों तक।">
+<link rel="canonical" href="https://dadisjainstories.com/games/gyan-chaupar/"><link rel="alternate" hreflang="hi" href="https://dadisjainstories.com/games/gyan-chaupar/"><link rel="alternate" hreflang="en" href="https://dadisjainstories.com/en/games/gyan-chaupar/"><link rel="alternate" hreflang="x-default" href="https://dadisjainstories.com/games/gyan-chaupar/"><script src="../../assets/lang.js" data-hi="../../games/gyan-chaupar/" data-en="../../en/games/gyan-chaupar/"></script>
+<meta property="og:title" content="ज्ञान चौपड़ · दादी की जैन कहानियाँ"><meta property="og:type" content="website">
+<meta property="og:url" content="https://dadisjainstories.com/games/gyan-chaupar/"><meta property="og:description" content="ज्ञान की पुरानी जैन चौपड़। गुणों की सीढ़ी चढ़ें, सही जवाब देकर क्रोध, मान, माया और लोभ के साँपों से बचें, और सिद्धशिला तक पहुँचें। 1 से 4 खिलाड़ी, नन्हे बच्चों से बड़ों तक।">
+<meta property="og:image" content="https://dadisjainstories.com/games/gyan-chaupar/cover.jpg">
+<link rel="icon" href="../../assets/logo.jpg"><link rel="stylesheet" href="game.css"></head><body>
+<header id="bar"><h1 data-t="title"></h1><button id="snd" type="button" aria-pressed="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M3 9v6h4l6 5V4L7 9z"/><path id="wave" d="M16 8q4 4 0 8M18.5 5q7 7 0 14" fill="none" stroke="currentColor" stroke-width="2"/></svg></button></header>
+<main id="play">
+  <div id="cloth"><svg id="board" aria-hidden="true"></svg></div>
+  <section id="panel">
+    <div id="who"></div>
+    <div id="talk"><img id="dadi" data-logo alt=""><p id="say" aria-live="polite"></p></div>
+    <button id="roll" type="button"><svg id="die" viewBox="0 0 60 60" width="56" height="56" aria-hidden="true"></svg><span data-t="roll"></span></button>
+  </section>
+</main>
+<div class="sheet" id="setup">
+  <div class="card">
+    <img data-logo alt="" class="hero">
+    <h2 data-t="title"></h2>
+    <p class="lead" data-t="lead"></p>
+    <button class="go alt" id="resume" type="button" hidden data-t="resume"></button>
+    <h3 data-t="who"></h3>
+    <div id="players"></div>
+    <div class="row"><button class="add" id="add" type="button" data-t="add"></button><button class="add" id="dadiplays" type="button" aria-pressed="false" data-t="dadiplays"></button></div>
+    <h3 data-t="howlong"></h3>
+    <div class="seg" id="size"><button type="button" data-b="small" aria-pressed="true"><b data-t="small"></b><span data-t="small2"></span></button><button type="button" data-b="full" aria-pressed="false"><b data-t="full"></b><span data-t="full2"></span></button></div>
+    <ul class="how"><li><i class="k ladder"></i><span data-t="h1"></span></li><li><i class="k lotus"></i><span data-t="h2"></span></li><li><i class="k snake"></i><span data-t="h3"></span></li></ul>
+    <button class="go" id="start" type="button" data-t="start"></button>
+  </div>
+</div>
+<div class="sheet" id="ask" hidden><div class="card" role="dialog" aria-modal="true" aria-labelledby="qt">
+  <p id="why"></p><h2 id="qt" tabindex="-1"></h2><button id="listen" type="button" hidden data-t="listen"></button>
+  <div id="opts"></div>
+  <div id="after" hidden><p id="verdict"></p><p id="exp"></p><p id="src"></p><button class="go" id="next" type="button" data-t="next"></button></div>
+</div></div>
+<div class="sheet" id="end" hidden><div class="card">
+  <svg id="shila" viewBox="0 0 200 120" aria-hidden="true"></svg>
+  <h2 id="won"></h2><div id="score"></div><div id="review"></div>
+  <button class="go" id="go-on" type="button" data-t="goon"></button><button class="go alt" id="again" type="button" data-t="again"></button>
+</div></div>
+
+<a id="home" href="../" lang="hi" aria-label="सभी खेल"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M14 5l-7 7 7 7"/></svg></a>
+<select id="lang" aria-label="भाषा / Language" autocomplete="off"><option value="hi" lang="hi" selected>हिंदी</option><option value="en" lang="en">English</option></select>
+<script src="text.hi.js"></script><script src="game.js"></script></body></html>
