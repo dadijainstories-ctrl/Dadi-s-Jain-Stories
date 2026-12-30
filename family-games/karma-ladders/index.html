@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Karma ladders</title>
+<meta name="description" content="A family board game inspired by the old Indian game of snakes and ladders, which was played to teach about good and bad actions, with Jain versions of its own. Ladders are kind acts like forgiving or sharing, and snakes are faults like anger or greed. A little child rolls one dice and counts along a 30-square board, a bigger kid rolls and taps the square they will land on on a 50-square board, and a grown-up adds two dice on the full 100-square board. Also called snakes and ladders or gyan chaupar.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; style-src-attr 'unsafe-inline'; img-src 'self'; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="../../assets/logo.jpg">
+<link rel="stylesheet" href="game.css">
+</head>
+<body class="site">
+<div id="art" aria-hidden="true"></div>
+<div id="play"><div id="note"></div><div id="board"></div><div id="bar"><div id="dice"></div><button id="roll">Roll</button></div></div>
+<a id="back" href="../">← All games</a>
+<div id="title"><h1 id="gname"></h1><p id="sub"></p></div>
+<div class="panel" id="menu">
+  <p id="tally"></p>
+  <div class="row">
+    <button class="lvl" id="l0"><b>Little one</b><span></span><i></i></button>
+    <button class="lvl" id="l1"><b>Big kid</b><span></span><i></i></button>
+    <button class="lvl" id="l2"><b>Grown-up</b><span></span><i></i></button>
+  </div>
+  <button id="learnbtn">What does this teach?</button>
+</div>
+<div id="hud" hidden>
+  <div class="big" id="score">0</div>
+  <div id="bar"><i></i></div>
+  <div id="lives"></div>
+  <button id="pause" aria-label="Pause"><svg width="20" height="20" fill="currentColor"><path d="M3 2h5v16H3zM12 2h5v16h-5z"/></svg></button>
+</div>
+<div id="toast" aria-live="polite"></div>
+<div class="panel" id="over" hidden>
+  <h2 id="msg"></h2><div class="big" id="pts"></div><p id="det"></p>
+  <div class="two"><button class="go" id="again">Play again</button><button class="go alt" id="pass">Pass the phone</button></div>
+</div>
+<div class="panel" id="rest" hidden>
+  <h2 style="text-align:center;font-size:34px;margin-bottom:14px">Paused</h2>
+  <div class="two"><button class="go" id="resume">Keep playing</button><button class="go alt" id="quit">Stop</button></div>
+</div>
+<div id="learn" hidden><div role="dialog" aria-modal="true" aria-labelledby="lh"><h2 id="lh">What this teaches</h2><div id="lbody"></div><button class="go" id="lclose">Back to the game</button></div></div>
+<button id="snd" aria-label="Sound on" aria-pressed="true"><svg width="24" height="24" fill="currentColor"><path d="M3 9v6h4l6 5V4L7 9z"/><path id="wave" d="M16 8q4 4 0 8M18.5 5q7 7 0 14" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+
+<script src="game.js"></script>
+</body>
+</html>
